@@ -1,0 +1,96 @@
+import { Route } from '@/types';
+
+// Placeholder routes shown before real GPX files are uploaded.
+// These use approximate Manchester streets as coordinates.
+export const DEMO_ROUTES: Route[] = [
+  {
+    id: 'demo-1',
+    name: 'Manchester Bee',
+    description:
+      "Trace the iconic Manchester worker bee through the streets of the Northern Quarter. A classic symbol of the city's industrious spirit.",
+    shape_category: 'symbol',
+    activity_type: 'run',
+    distance_km: 7.4,
+    elevation_gain_m: 42,
+    gpx_url: '',
+    area: 'Northern Quarter',
+    difficulty: 'moderate',
+    tags: ['bee', 'symbol', 'northern-quarter', 'iconic'],
+    created_at: '2024-01-15T10:00:00Z',
+  },
+  {
+    id: 'demo-2',
+    name: 'Ancoats Star',
+    description:
+      'A five-pointed star winding through regenerated Ancoats. Mix of canal towpaths and street running.',
+    shape_category: 'symbol',
+    activity_type: 'both',
+    distance_km: 5.2,
+    elevation_gain_m: 18,
+    gpx_url: '',
+    area: 'Ancoats',
+    difficulty: 'easy',
+    tags: ['star', 'ancoats', 'canal', 'flat'],
+    created_at: '2024-01-20T10:00:00Z',
+  },
+  {
+    id: 'demo-3',
+    name: 'Didsbury Heart',
+    description:
+      "A love heart route through leafy Didsbury village and Fletcher Moss park. Perfect for a romantic Valentine's run.",
+    shape_category: 'symbol',
+    activity_type: 'run',
+    distance_km: 9.1,
+    elevation_gain_m: 67,
+    gpx_url: '',
+    area: 'Didsbury',
+    difficulty: 'moderate',
+    tags: ['heart', 'didsbury', 'parks', 'scenic'],
+    created_at: '2024-02-10T10:00:00Z',
+  },
+  {
+    id: 'demo-4',
+    name: 'Salford Rocket',
+    description:
+      'Launch yourself around MediaCityUK and the Salford Quays in this rocket-shaped route. Great for cyclists.',
+    shape_category: 'object',
+    activity_type: 'cycle',
+    distance_km: 14.6,
+    elevation_gain_m: 31,
+    gpx_url: '',
+    area: 'Salford Quays',
+    difficulty: 'moderate',
+    tags: ['rocket', 'salford', 'mediacityuk', 'quays'],
+    created_at: '2024-02-22T10:00:00Z',
+  },
+  {
+    id: 'demo-5',
+    name: 'Chorlton Arrow',
+    description:
+      "A bold arrow pointing north through Chorlton's streets and Chorlton Water Park.",
+    shape_category: 'symbol',
+    activity_type: 'run',
+    distance_km: 6.8,
+    elevation_gain_m: 29,
+    gpx_url: '',
+    area: 'Chorlton',
+    difficulty: 'easy',
+    tags: ['arrow', 'chorlton', 'water-park'],
+    created_at: '2024-03-05T10:00:00Z',
+  },
+  {
+    id: 'demo-6',
+    name: 'Heaton Park Crown',
+    description:
+      'A royal crown route using the vast grounds of Heaton Park — one of the largest municipal parks in Europe.',
+    shape_category: 'symbol',
+    activity_type: 'both',
+    distance_km: 18.3,
+    elevation_gain_m: 112,
+    gpx_url: '',
+    area: 'Heaton Park',
+    difficulty: 'hard',
+    tags: ['crown', 'heaton-park', 'long', 'hills'],
+    created_at: '2024-03-18T10:00:00Z',
+  },
+];

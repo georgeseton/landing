@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0a0a0f;
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Leaflet map dark theme tweaks */
+.leaflet-container {
+  background: #111118 !important;
+}
+
+.leaflet-tile-pane {
+  filter: brightness(0.85) saturate(0.7);
+}
+
+.leaflet-control-attribution {
+  background: rgba(0,0,0,0.6) !important;
+  color: #666 !important;
+  font-size: 10px !important;
+}
+
+.leaflet-control-attribution a {
+  color: #888 !important;
+}
+
+.leaflet-bar a {
+  background: #1a1a28 !important;
+  color: #ccc !important;
+  border-color: #333 !important;
+}
+
+.leaflet-bar a:hover {
+  background: #222235 !important;
+  color: #fff !important;
+}
